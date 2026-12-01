@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>OS.INSTALL // 3.° Medio</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-bright":"#3c383c","on-primary-container":"#004965","on-tertiary":"#003640","inverse-primary":"#00668a","surface":"#151216","on-tertiary-fixed-variant":"#004e5c","tertiary-container":"#29c1df","on-secondary-fixed-variant":"#92002a","tertiary":"#54ddfc","surface-variant":"#373338","on-secondary":"#67001b","surface-dim":"#151216","tertiary-fixed-dim":"#4cd7f6","surface-container-high":"#2c292d","on-error":"#690005","inverse-on-surface":"#332f34","on-error-container":"#ffdad6","on-tertiary-container":"#004b58","on-background":"#e8e0e6","surface-container-lowest":"#100d11","surface-container":"#221e23","secondary-fixed-dim":"#ffb2b7","primary-fixed":"#c4e7ff","secondary-fixed":"#ffdadb","outline":"#87929a","error":"#ffb4ab","on-surface":"#e8e0e6","on-primary-fixed-variant":"#004c69","on-secondary-fixed":"#40000d","background":"#151216","error-container":"#93000a","secondary":"#ffb2b7","primary":"#8ed5ff","surface-tint":"#7bd0ff","primary-container":"#38bdf8","inverse-surface":"#e8e0e6","tertiary-fixed":"#acedff","surface-container-low":"#1e1a1f","surface-container-highest":"#373338","on-secondary-container":"#ffc2c4","on-tertiary-fixed":"#001f26","outline-variant":"#3e484f","on-surface-variant":"#bdc8d1","primary-fixed-dim":"#7bd0ff","on-primary":"#00354a","on-primary-fixed":"#001e2c","secondary-container":"#b50036"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.5rem","gutter-mobile":"1rem","space-xl":"2.5rem","space-sm":"0.5rem","space-lg":"1.5rem","margin":"3rem","space-xs":"0.25rem","margin-mobile":"1rem","space-md":"1rem","margin-tablet":"2rem"},"fontFamily":{"label-sm":["Geist"],"code-snippet":["Geist"],"display-lg":["Space Grotesk"],"title-md":["Geist"],"body-md":["Geist"],"label-md":["Geist"],"headline-xl":["Space Grotesk"],"headline-sm":["Space Grotesk"],"display-lg-mobile":["Space Grotesk"],"headline-xl-mobile":["Space Grotesk"],"body-sm":["Geist"],"body-lg":["Geist"],"headline-md":["Space Grotesk"]},"fontSize":{"label-sm":["0.75rem",{"lineHeight":"1rem","letterSpacing":"0.03em","fontWeight":"500"}],"code-snippet":["0.875rem",{"lineHeight":"1.45rem","letterSpacing":"0em","fontWeight":"400"}],"display-lg":["3.5rem",{"lineHeight":"4rem","letterSpacing":"-0.03em","fontWeight":"600"}],"title-md":["1.125rem",{"lineHeight":"1.6rem","letterSpacing":"-0.005em","fontWeight":"500"}],"body-md":["0.9375rem",{"lineHeight":"1.5rem","letterSpacing":"0em","fontWeight":"400"}],"label-md":["0.875rem",{"lineHeight":"1.25rem","letterSpacing":"0.015em","fontWeight":"500"}],"headline-xl":["2.5rem",{"lineHeight":"3rem","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-sm":["1.25rem",{"lineHeight":"1.75rem","letterSpacing":"-0.01em","fontWeight":"500"}],"display-lg-mobile":["2.25rem",{"lineHeight":"2.75rem","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-xl-mobile":["1.75rem",{"lineHeight":"2.25rem","letterSpacing":"-0.01em","fontWeight":"600"}],"body-sm":["0.8125rem",{"lineHeight":"1.25rem","letterSpacing":"0.01em","fontWeight":"400"}],"body-lg":["1.0625rem",{"lineHeight":"1.65rem","letterSpacing":"0em","fontWeight":"400"}],"headline-md":["1.75rem",{"lineHeight":"2.25rem","letterSpacing":"-0.015em","fontWeight":"500"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md min-w-max"><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-semibold">OS.INSTALL</span><span class="font-headline-sm text-headline-sm text-outline-variant font-normal">//</span><span class="font-title-md text-title-md text-on-surface">3.° Medio</span><span class="px-space-xs py-0.5 rounded bg-surface-container-high text-tertiary font-label-sm text-label-sm uppercase tracking-wider">Programación</span></div><span class="font-body-sm text-body-sm text-on-surface-variant">Autores: Darcy Lopez &amp; Antonia Navarro</span></div></div><nav class="hidden xl:flex items-center gap-space-md overflow-x-auto py-space-xs" data-active-classes="text-primary font-semibold"><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="inicio" href="#">Inicio</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="introduccion" href="#">Introducción</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="objetivos" href="#">Objetivos</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="fundamentos" href="#">Fundamentos</a><a aria-current="page" class="uppercase tracking-wider transition-colors whitespace-nowrap text-primary font-semibold" data-path="herramientas" href="#">Herramientas</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="tutorial" href="#">Tutorial</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="laboratorio" href="#">Laboratorio</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="evidencias" href="#">Evidencias</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="diagnostico" href="#">Diagnóstico</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="evaluacion" href="#">Evaluación</a><a class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" data-path="bibliografia" href="#">Bibliografía</a></nav><div class="flex items-center gap-space-md min-w-max"><a class="relative inline-flex items-center justify-center p-0.5 rounded-lg overflow-hidden group bg-gradient-to-r from-primary-container to-secondary-container shadow-[0_0_16px_rgba(56,189,248,0.25)] hover:shadow-[0_0_20px_rgba(244,63,94,0.35)] transition-all" data-path="tutorial" href="#"><span class="px-space-md py-space-xs rounded-[calc(0.5rem-2px)] bg-surface-container-lowest transition-all group-hover:bg-opacity-0"><span class="font-label-md text-label-md font-semibold text-on-surface group-hover:text-surface-container-lowest transition-colors">Comenzar Guía</span></span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Ambient Luminance Glows -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-32 left-1/4 w-96 h-96 rounded-full bg-primary-container/10 blur-[120px] pointer-events-none"></div>
+<div class="absolute -top-20 right-1/4 w-80 h-80 rounded-full bg-secondary-container/15 blur-[140px] pointer-events-none"></div>
+<!-- Subheader & Panoramic Title Area -->
+<div class="w-full px-gutter pt-space-xl pb-space-lg">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md border-none">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm uppercase tracking-wider">Módulo Práctico // Técnico-Profesional</span>
+<span class="text-outline-variant font-code-snippet text-code-snippet">//</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">3.° Medio Programación</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight font-semibold">
+            Taller de Despliegue <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-container via-tertiary to-secondary">&amp; Tutorial de Instalación</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Matriz de requerimientos de laboratorio, utilidades de bajo nivel y guía secuencial estandarizada de 13 fases para despliegue de Sistemas Operativos en hardware cliente.
+          </p>
+</div>
+<!-- Telemetry Pill / Progress Tracker -->
+<div class="bg-surface-container-low px-space-md py-space-sm rounded-xl flex items-center gap-space-md shadow-lg">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-outline">Protocolo Activo</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">13 Fases Validadas</span>
+</div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">terminal</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 1: HERRAMIENTAS Y ESPECIFICACIONES TÉCNICAS -->
+<section class="w-full px-gutter py-space-lg">
+<div class="flex flex-col gap-space-md mb-space-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container shadow-[0_0_10px_#38bdf8]"></span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold">01 // Instrumental Técnico &amp; Requisitos</h2>
+</div>
+<span class="font-code-snippet text-code-snippet text-on-surface-variant bg-surface-container-high px-space-sm py-0.5 rounded">ENV: UEFI_x86_64 // BOOT_VERIFIED</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-4xl">
+        Antes de iniciar la fase de particionado o escritura en flash drive, verifique la disponibilidad del software de orquestación y las especificaciones físicas mínimas de la unidad de prueba.
+      </p>
+</div>
+<!-- Bento Grid of 7 Tools -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Card 1: Computador x64 -->
+<div class="group bg-surface-container p-space-md rounded-xl flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-primary-container to-transparent opacity-80"></div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">laptop_mac</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase bg-surface-container-lowest px-2 py-0.5 rounded">Hardware Base</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Computador / Notebook x64</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Unidad de cómputo para despliegue. Debe soportar virtualización dirigida y arquitectura de 64 bits con al menos 2 núcleos.</p>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest/60 -mx-space-md -mb-space-md px-space-md py-space-sm flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline">RAM Mínima:</span>
+<span class="text-on-surface font-semibold">4.0 GB (8 GB rec.)</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline">Almacenamiento:</span>
+<span class="text-on-surface font-semibold">SSD 64 GB+ / SATA-NVMe</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Pendrive Booteable -->
+<div class="group bg-surface-container p-space-md rounded-xl flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-secondary-container to-transparent opacity-80"></div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">usb</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary uppercase bg-surface-container-lowest px-2 py-0.5 rounded">Medio Flash</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Pendrive Booteable</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Memoria flash externa de alta velocidad para volcado de imagen ISO íntegra, sin clústeres dañados.</p>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest/60 -mx-space-md -mb-space-md px-space-md py-space-sm flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline">Capacidad:</span>
+<span class="text-on-surface font-semibold">8 GB - 16 GB Mínimo</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline">Bus / Tasa:</span>
+<span class="text-on-surface font-semibold">USB 3.0 / 3.2 Gen 1</span>
+</div>
+</div>
+</div>
+<!-- Card 3: BIOS / UEFI Firmware -->
+<div class="group bg-surface-container p-space-md rounded-xl flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-primary to-transparent opacity-80"></div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary-fixed-dim">
+<span class="material-symbols-outlined">memory</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase bg-surface-container-lowest px-2 py-0.5 rounded">Firmware</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Firmware BIOS / UEFI</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Interfaz de placa madre para habilitar Secure Boot, TPM 2.0 y gestión de prioridades de encendido.</p>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest/60 -mx-space-md -mb-space-md px-space-md py-space-sm flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline">Modo Recomendado:</span>
+<span class="text-on-surface font-semibold">Native UEFI Only</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline">Acceso Común:</span>
+<span class="text-on-surface font-semibold">F2 / F10 / F12 / SUPR</span>
+</div>
+</div>
+</div>
+<!-- Card 4: Rufus Engine -->
+<div class="group bg-surface-container p-space-md rounded-xl flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-secondary to-transparent opacity-80"></div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-secondary-fixed-dim">
+<span class="material-symbols-outlined">developer_board</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary uppercase bg-surface-container-lowest px-2 py-0.5 rounded">Software ISO</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Rufus Utility</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Herramienta portátil avanzada para formateo raw y particionamiento en esquemas modernos GPT o heredados MBR.</p>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest/60 -mx-space-md -mb-space-md px-space-md py-space-sm flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline">Esquema:</span>
+<span class="text-on-surface font-semibold">GPT para UEFI</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline">Sistema Archivos:</span>
+<span class="text-on-surface font-semibold">FAT32 / NTFS</span>
+</div>
+</div>
+</div>
+<!-- Card 5: Media Creation Tool -->
+<div class="group bg-surface-container p-space-md rounded-xl flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-primary-container to-transparent opacity-80"></div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">cloud_download</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase bg-surface-container-lowest px-2 py-0.5 rounded">Oficial</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Media Creation Tool</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Asistente verificado de Microsoft que descarga e inyecta la última compilación estable sin firmas adulteradas.</p>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest/60 -mx-space-md -mb-space-md px-space-md py-space-sm flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline">Licenciamiento:</span>
+<span class="text-on-surface font-semibold">Descarga Libre Oficial</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline">Salida:</span>
+<span class="text-on-surface font-semibold">USB Directo o ISO</span>
+</div>
+</div>
+</div>
+<!-- Card 6: Conexión a Internet -->
+<div class="group bg-surface-container p-space-md rounded-xl flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-secondary-container to-transparent opacity-80"></div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">wifi_tethering</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary uppercase bg-surface-container-lowest px-2 py-0.5 rounded">Red / Datos</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Conexión de Red Estable</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Canal Ethernet cableado o Wi-Fi para validación del hash SHA-256 de imágenes y fetch de paquetes de controladores.</p>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest/60 -mx-space-md -mb-space-md px-space-md py-space-sm flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline">Ancho de Banda:</span>
+<span class="text-on-surface font-semibold">15+ Mbps recomendado</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline">Tipo:</span>
+<span class="text-on-surface font-semibold">RJ-45 Directo sugerido</span>
+</div>
+</div>
+</div>
+<!-- Card 7: Kit Físico (Spans 2 cols on desktop for asymmetric layout) -->
+<div class="group bg-surface-container p-space-md rounded-xl flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 relative overflow-hidden md:col-span-2">
+<div class="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-primary-container via-tertiary to-secondary-container opacity-80"></div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">home_repair_service</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary uppercase bg-surface-container-lowest px-2 py-0.5 rounded">Soporte Hardware</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Kit Físico &amp; Destornilladores de Precisión</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Herramental antiestático para desmontaje de tapas de servicio, anclaje de unidades de estado sólido M.2 NVMe o limpieza de contactos previa al despliegue masivo en el taller escolar.</p>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest/60 -mx-space-md -mb-space-md px-space-md py-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-outline">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check_circle</span> Philips PH00 / PH0 / PH1
+          </div>
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-outline">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check_circle</span> Pulsera ESD antiestática
+          </div>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Protocolo ESD Seguro</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: TUTORIAL PASO A PASO (13 PASOS EN DESKTOP 2-COLUMN TIMELINE) -->
+<section class="w-full px-gutter py-space-xl">
+<div class="flex flex-col gap-space-xs mb-space-xl">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container shadow-[0_0_10px_#b50036]"></span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold">02 // Guía Secuencial de Despliegue (13 Fases)</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+        Siga rigurosamente cada procedimiento técnico. Cada tarjeta cuenta con su correspondiente indicador de telemetría y captura visual documentada para evaluación de laboratorio.
+      </p>
+</div>
+<!-- 2-Column Asymmetric Timeline Grid -->
+<div class="grid grid-cols-1 xl:grid-cols-2 gap-space-lg items-start">
+<!-- PASO 1 -->
+<article class="bg-surface-container-low p-space-md rounded-xl shadow-lg relative flex flex-col gap-space-md hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center font-headline-sm text-headline-sm font-semibold">01</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-primary">Prevención de Datos</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Respaldo Integral de Información</h3>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">shield</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Antes de modificar tablas de partición, extraiga archivos personales, certificados y perfiles a un disco externo o almacenamiento cloud. Toda partición formateada perderá sus sectores lógicos irremediablemente.
+        </p>
+<!-- Screenshot Frame -->
+<div class="relative w-full h-52 rounded-lg bg-surface-container-lowest overflow-hidden shadow-inner flex flex-col">
+<div class="h-7 w-full bg-surface-container-high/90 px-space-xs flex items-center justify-between text-outline">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary/60"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-bright"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary/60"></span>
+</div>
+<span class="font-code-snippet text-[11px] text-on-surface-variant tracking-wider">CAPTURA_EVIDENCIA // BACKUP_LOG.PNG</span>
+<span class="material-symbols-outlined text-[14px]">photo_camera</span>
+</div>
+<div class="relative flex-1 w-full bg-cover bg-center" data-alt="A clean top-down desktop screen capture of an operating system file explorer executing a batch file backup transfer to an external encrypted drive, soft ambient cyan terminal highlights in a high contrast tech lab setting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA8AVBhvJB7swKokKQsrdr1K9xFiAMJ9QI3e2R6YQQFp9UbT-gyr8FsjQk4JYZK0-gUJJlsMVEqECV_EsCE4BdP0T46q_fXmA_azwG1LnZk2-uWhMm0v2c-vvk7iud2L6q6Nr78aFed7tr-rC0Pp1hbdLCEVPOz2qyDhHT0VyEj57rxHndxhonqeNsViti4nIbXtojuIIIKzje77j1PBukkKvCE59C7ianWcV3a36WD')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<span class="absolute bottom-2 left-3 font-code-snippet text-xs text-primary bg-surface-container-lowest/80 px-2 py-0.5 rounded">Status: CRC32 Verified</span>
+</div>
+</div>
+</article>
+<!-- PASO 2 -->
+<article class="bg-surface-container-low p-space-md rounded-xl shadow-lg relative flex flex-col gap-space-md hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center font-headline-sm text-headline-sm font-semibold">02</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-secondary">Escritura Flash</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Preparación del Pendrive Booteable</h3>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">usb</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Inicie Rufus o Media Creation Tool. Seleccione la ISO descargada, asigne el esquema de partición en <strong>GPT</strong> y el sistema de destino en <strong>UEFI (no CSM)</strong>. Inicie el flasheo del volumen USB.
+        </p>
+<div class="relative w-full h-52 rounded-lg bg-surface-container-lowest overflow-hidden shadow-inner flex flex-col">
+<div class="h-7 w-full bg-surface-container-high/90 px-space-xs flex items-center justify-between text-outline">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary/60"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-bright"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary/60"></span>
+</div>
+<span class="font-code-snippet text-[11px] text-on-surface-variant tracking-wider">RUFUS_CONFIG_GPT_UEFI.PNG</span>
+<span class="material-symbols-outlined text-[14px]">photo_camera</span>
+</div>
+<div class="relative flex-1 w-full bg-cover bg-center" data-alt="Technical interface view of the Rufus flash utility flashing a 16GB flash drive with Windows installation files, glowing progress bar in sky cyan, dark espresso themed computer laboratory aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBKD9CrlFGtcu_SysOqt5y038JOzCcL-Yr6QmtpEzg7pxLF2C1rARg82AWhghCfe8yCHY9EjhadeOfew1LrpprITP42W4Lq9586_JXGFjrRH9UlG99HQ9G4iQr_AYMHSoIsncVNa2dlRqKBK4q49q0Y4sxs3fUm2d8vvhsxoYoqchV10hh1zXn6NMsEAQZXktPWjlZgiV-8zn-BxFTr4HQWgQ70TlYsM_7BXDfGnKFn')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<span class="absolute bottom-2 left-3 font-code-snippet text-xs text-secondary bg-surface-container-lowest/80 px-2 py-0.5 rounded">Volume: FAT32_UEFI</span>
+</div>
+</div>
+</article>
+<!-- PASO 3 -->
+<article class="bg-surface-container-low p-space-md rounded-xl shadow-lg relative flex flex-col gap-space-md hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center font-headline-sm text-headline-sm font-semibold">03</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-primary">Conexión Física</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Inserción de Unidad USB Directa</h3>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">cable</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Con el computador completamente apagado, conecte el pendrive en un puerto USB nativo directo a la placa base (panel posterior en torres o puerto 3.0 sin hubs intermediarios).
+        </p>
+<div class="relative w-full h-52 rounded-lg bg-surface-container-lowest overflow-hidden shadow-inner flex flex-col">
+<div class="h-7 w-full bg-surface-container-high/90 px-space-xs flex items-center justify-between text-outline">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary/60"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-bright"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary/60"></span>
+</div>
+<span class="font-code-snippet text-[11px] text-on-surface-variant tracking-wider">USB_DIRECT_CONNECTION.PNG</span>
+<span class="material-symbols-outlined text-[14px]">photo_camera</span>
+</div>
+<div class="relative flex-1 w-full bg-cover bg-center" data-alt="Close up photography of an ultra sleek USB 3.0 metallic flash drive being inserted into a high end laptop chassis port, deep ambient lighting with moody espresso tones and subtle cyan rim reflection." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDYnibYCL8-UeVcY-3sMeIictS-ZnOr7Uh5HEoudMAUppg06ttlT8SoLCk7zWgU3444XNlhRhdTLcP6HK0nJXXyadugo1sHrfZaSPY78igH5iRPE-7q3izwKy0C3h4hd1_dXRaoIZSVO7p_Qaq3mvwblWX0zUrO7d9tyIPNIHXcx3ENEAgB-GDWIAxKtgLTlxLotUBUcenXAABcMDZ7_1RO6a6Fh-G9L6Q4YxVGgh4o')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<span class="absolute bottom-2 left-3 font-code-snippet text-xs text-primary bg-surface-container-lowest/80 px-2 py-0.5 rounded">Port: USB 3.2 Gen1</span>
+</div>
+</div>
+</article>
+<!-- PASO 4 -->
+<article class="bg-surface-container-low p-space-md rounded-xl shadow-lg relative flex flex-col gap-space-md hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center font-headline-sm text-headline-sm font-semibold">04</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-secondary">Acceso Firmware</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Ingreso a BIOS / UEFI Setup</h3>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">keyboard</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Encienda el equipo e inmediatamente presione de forma repetida la tecla designada por el fabricante (típicamente <strong>F2, F10, F12 o Supr/Del</strong>) para interrumpir el POST y entrar al gestor de hardware.
+        </p>
+<div class="relative w-full h-52 rounded-lg bg-surface-container-lowest overflow-hidden shadow-inner flex flex-col">
+<div class="h-7 w-full bg-surface-container-high/90 px-space-xs flex items-center justify-between text-outline">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary/60"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-bright"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary/60"></span>
+</div>
+<span class="font-code-snippet text-[11px] text-on-surface-variant tracking-wider">UEFI_POST_INTERRUPT.PNG</span>
+<span class="material-symbols-outlined text-[14px]">photo_camera</span>
+</div>
+<div class="relative flex-1 w-full bg-cover bg-center" data-alt="A computer monitor screen displaying a modern graphical UEFI BIOS configuration menu, motherboard hardware diagnostic telemetry, voltages, and hardware components in an ambient dimly lit engineering environment." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDaxDdMQCgO1O7OdnalRHaG_7QwICCfr7bbUN3PEHUw-7-W8K8Tp7mLxI4foMOnD75IVmFzQRLQ0Dfi9D_zdY1iC9SHLD8f4aMuymw8WzuFrpzSE0OhBvc-ZojzZgexgFfAlqSq8ynDkse3lY3d3Q4VCNCmGgSaUKxSWKw76RBgjO7QdowWicEqd1S9JgIksH0Js7zkUCf8-4fX2Ic1PGS0IMyAKyfsMbCM4rdAUsGf')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<span class="absolute bottom-2 left-3 font-code-snippet text-xs text-secondary bg-surface-container-lowest/80 px-2 py-0.5 rounded">Prompt: Key Trigger Active</span>
+</div>
+</div>
+</article>
+<!-- PASO 5 -->
+<article class="bg-surface-container-low p-space-md rounded-xl shadow-lg relative flex flex-col gap-space-md hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center font-headline-sm text-headline-sm font-semibold">05</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-primary">Prioridad de Arranque</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Selección de Boot Priority USB</h3>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">swap_vert</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Navegue hasta la pestaña <em>Boot / Arranque</em>. Coloque <strong>UEFI: [Nombre de su Flash Drive]</strong> en la primera posición (`Boot Option #1`). Guarde los cambios presionando <strong>F10</strong> y reinicie.
+        </p>
+<div class="relative w-full h-52 rounded-lg bg-surface-container-lowest overflow-hidden shadow-inner flex flex-col">
+<div class="h-7 w-full bg-surface-container-high/90 px-space-xs flex items-center justify-between text-outline">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary/60"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-bright"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary/60"></span>
+</div>
+<span class="font-code-snippet text-[11px] text-on-surface-variant tracking-wider">BOOT_ORDER_OVERRIDE.PNG</span>
+<span class="material-symbols-outlined text-[14px]">photo_camera</span>
+</div>
+<div class="relative flex-1 w-full bg-cover bg-center" data-alt="Screenshot of an advanced BIOS boot priority configuration menu showing UEFI USB partition moved to the first boot slot above internal NVMe storage, subtle cyan selection cursor glowing on dark slate background." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD7lMz4kTStk5qAAHDCNVNr0zHuI9QPamQHDDnqsGuu1Qm3yGhmsU7WXsDYNWo6G6Bi2zbKY-457Fpa8FiUMil7WkEAIF1aw93jX8DilPfj9FUgDgDBwNj6RZ_e8UvGQVb8Wxf45c0_L5Evpk_4_vgKqEN17-f1ulNDLGPZ-Aqk4-AsWoiLH4jySmE0SdO62A7d1z5Ix2PurXRlwCaSL4fNiy9zDsREH7hMHGyd5Bao')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<span class="absolute bottom-2 left-3 font-code-snippet text-xs text-primary bg-surface-container-lowest/80 px-2 py-0.5 rounded">Priority: Option #1 Set</span>
+</div>
+</div>
+</article>
+<!-- PASO 6 -->
+<article class="bg-surface-container-low p-space-md rounded-xl shadow-lg relative flex flex-col gap-space-md hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center font-headline-sm text-headline-sm font-semibold">06</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-secondary">Carga del Kernel</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Inicio del Asistente Instalador</h3>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">power_settings_new</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          El computador leerá el WinPE (Windows Preinstallation Environment) desde el pendrive. Aparecerá el logotipo oficial y la rueda giratoria de carga en memoria RAM temporal.
+        </p>
+<div class="relative w-full h-52 rounded-lg bg-surface-container-lowest overflow-hidden shadow-inner flex flex-col">
+<div class="h-7 w-full bg-surface-container-high/90 px-space-xs flex items-center justify-between text-outline">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary/60"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-bright"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary/60"></span>
+</div>
+<span class="font-code-snippet text-[11px] text-on-surface-variant tracking-wider">WINPE_KERNEL_BOOT.PNG</span>
+<span class="material-symbols-outlined text-[14px]">photo_camera</span>
+</div>
+<div class="relative flex-1 w-full bg-cover bg-center" data-alt="High contrast screen capture of an operating system initialization screen, minimalist dark blue and cyan logo loader with a clean modern loading ring on deep black display." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAq2B6nT54AaaOKHHqFFnufiPyTTjLqKIIP5p2hcNDoa81CAh4Rafx39duEXwV40abj7tOrQ6i8D_feziI60AETkj02FczRaRCWaslrtgsImaaUzIb33oUlbfkd0T8HcT0u7PuXlgFT57ZZeVvAtjteWD5sD33V8JP4vE0rQ73Q2xiVY1MzPBaRg-l4yjCIyMze3aGYDQcEdaR2M0wbcqrLjGxksrKE04uIkSycZMSF')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<span class="absolute bottom-2 left-3 font-code-snippet text-xs text-secondary bg-surface-container-lowest/80 px-2 py-0.5 rounded">Kernel: PE x64 Loaded</span>
+</div>
+</div>
+</article>
+<!-- PASO 7 -->
+<article class="bg-surface-container-low p-space-md rounded-xl shadow-lg relative flex flex-col gap-space-md hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center font-headline-sm text-headline-sm font-semibold">07</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-primary">Localización</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Configuración Regional e Idioma</h3>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">language</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          En la primera ventana modal, elija el idioma del sistema, el formato de hora y moneda (<em>Español - Chile</em>) y la distribución del teclado (<em>Latinoamericano</em>). Pulse en <em>Siguiente</em>.
+        </p>
+<div class="relative w-full h-52 rounded-lg bg-surface-container-lowest overflow-hidden shadow-inner flex flex-col">
+<div class="h-7 w-full bg-surface-container-high/90 px-space-xs flex items-center justify-between text-outline">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary/60"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-bright"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary/60"></span>
+</div>
+<span class="font-code-snippet text-[11px] text-on-surface-variant tracking-wider">LOCALE_REGIONAL_SETUP.PNG</span>
+<span class="material-symbols-outlined text-[14px]">photo_camera</span>
+</div>
+<div class="relative flex-1 w-full bg-cover bg-center" data-alt="Software setup dialog screen showing drop down menus for Language selection, Currency format for Spanish Latin America, and keyboard mapping layout with Next button glowing slightly." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDY3SVI0Exoo2QOmx1VhNxHh12ec0caPDjHsWmBBks859Qqus0slWSJ8MD_56aPuAGX_4B54H6lw9t0YYgu2pKMLKgh--Nulh1Mq4-ACOWbGb4ODjapoOFOuncF-dUHR5-xq88XMlZjM25StrSFR-w4QYdoB318y6PSce298a4fXKEU0lOV5oqD28FeeXqnaFR-OaaBE6a-4Z-YK7J8FHGjloRP7KqM0eUs4HoJK3cS')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<span class="absolute bottom-2 left-3 font-code-snippet text-xs text-primary bg-surface-container-lowest/80 px-2 py-0.5 rounded">Locale: es-CL // Latam</span>
+</div>
+</div>
+</article>
+<!-- PASO 8 -->
+<article class="bg-surface-container-low p-space-md rounded-xl shadow-lg relative flex flex-col gap-space-md hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center font-headline-sm text-headline-sm font-semibold">08</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-secondary">Gestor de Discos</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Particionamiento &amp; Selección de Disco</h3>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">pie_chart</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Opción <em>Personalizada: Instalar solo Windows (avanzado)</em>. En instalaciones limpias, elimine particiones obsoletas hasta dejar el <em>Espacio sin asignar en la unidad 0</em> y presione <em>Siguiente</em> para estructurado automático GPT.
+        </p>
+<div class="relative w-full h-52 rounded-lg bg-surface-container-lowest overflow-hidden shadow-inner flex flex-col">
+<div class="h-7 w-full bg-surface-container-high/90 px-space-xs flex items-center justify-between text-outline">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary/60"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-bright"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary/60"></span>
+</div>
+<span class="font-code-snippet text-[11px] text-on-surface-variant tracking-wider">DISK_PARTITION_TABLE.PNG</span>
+<span class="material-symbols-outlined text-[14px]">photo_camera</span>
+</div>
+<div class="relative flex-1 w-full bg-cover bg-center" data-alt="Technical screen capture of the hard drive partitioning manager during OS setup, showing unallocated drive space table, delete, format and new partition controls in a clean slate UI." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCLSeRlr2BNQlPUw162j334_9yOEWWbovgW2kqZmHVPDgiHF0bFzFVKp54xxUYAGsztXbnu704ku2yjXaJQi19bP9TQ7OtEuINos-niNtCy9YyEpx6bbIBYpUJsrk76niUPoVn4B7rLDtjBwMQHOv5bRvRXfl_Edk7cHdTZQhA2oLtjyi1q4cCA4Ugm-AaQpPKHCN5n8pqLfQtpi8ocbhhM7qhLNq5PhhuyV9AugpPl')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<span class="absolute bottom-2 left-3 font-code-snippet text-xs text-secondary bg-surface-container-lowest/80 px-2 py-0.5 rounded">Disk: Unallocated Space GPT</span>
+</div>
+</div>
+</article>
+<!-- PASO 9 -->
+<article class="bg-surface-container-low p-space-md rounded-xl shadow-lg relative flex flex-col gap-space-md hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center font-headline-sm text-headline-sm font-semibold">09</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-primary">Descompresión</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Instalación de Archivos y Componentes</h3>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">inventory_2</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          El asistente copia la imagen WIM, expande los binarios del sistema, instala características y empaqueta las actualizaciones iniciales. No desconecte la alimentación eléctrica.
+        </p>
+<div class="relative w-full h-52 rounded-lg bg-surface-container-lowest overflow-hidden shadow-inner flex flex-col">
+<div class="h-7 w-full bg-surface-container-high/90 px-space-xs flex items-center justify-between text-outline">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary/60"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-bright"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary/60"></span>
+</div>
+<span class="font-code-snippet text-[11px] text-on-surface-variant tracking-wider">FILE_EXPANSION_PROGRESS.PNG</span>
+<span class="material-symbols-outlined text-[14px]">photo_camera</span>
+</div>
+<div class="relative flex-1 w-full bg-cover bg-center" data-alt="Screen view showing the installation progress list with checkmarks on copying files and getting files ready for installation at eighty seven percent completed in a modern dark themed tech installer." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDoqNwHsIhOCiGQJ-ikah0AgBnG5RMzVaT9jDNUUvRuSSud-I_U4qUiWED_zlwv9BVKoBp7IhBk0nZ4CSd8h_XXRfJjeG27UGMrf34ypVfIPz_Yb6jQ8lzuoaVqYGWeVzvGR7paT-nT87lYBxQA5XA9ER9RvraE5G2EdJofYkpw7swPzS-VaSQl-ZeRnT-y1peE-pABz22wsLuVS8uHderkZ6ONaafp8a1_UXl4ZH-4')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<span class="absolute bottom-2 left-3 font-code-snippet text-xs text-primary bg-surface-container-lowest/80 px-2 py-0.5 rounded">Progress: 87% Decompressed</span>
+</div>
+</div>
+</article>
+<!-- PASO 10 -->
+<article class="bg-surface-container-low p-space-md rounded-xl shadow-lg relative flex flex-col gap-space-md hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center font-headline-sm text-headline-sm font-semibold">10</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-secondary">Primer Reinicio</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Reinicio y Retiro del Medio USB</h3>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">replay</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          El sistema completará la cuenta regresiva de 10 segundos y reiniciará. <strong>Retire el pendrive booteable</strong> en esta ventana de tiempo para evitar que la máquina vuelva a arrancar en el medio de instalación.
+        </p>
+<div class="relative w-full h-52 rounded-lg bg-surface-container-lowest overflow-hidden shadow-inner flex flex-col">
+<div class="h-7 w-full bg-surface-container-high/90 px-space-xs flex items-center justify-between text-outline">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary/60"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-bright"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary/60"></span>
+</div>
+<span class="font-code-snippet text-[11px] text-on-surface-variant tracking-wider">SYSTEM_REBOOT_TRIGGER.PNG</span>
+<span class="material-symbols-outlined text-[14px]">photo_camera</span>
+</div>
+<div class="relative flex-1 w-full bg-cover bg-center" data-alt="Screen prompt showing Windows needing to restart to continue with countdown progress bar, subtle pink warm warning styling in a sleek high tech operating system installation UI." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCMVZnJnFL8GdKwBdwLTMJrDtm8iH1CQYGWQEBoKmsT9ohrP0yLNNA_HgUb3VYdBczH_nIjoXFOqtxlKKs38KdURj7Sto9ow2CK2gdCjs2OA9tLgky6FAUcb0C-JNPEaDHgtfOj4VWLEwjLjE4l8QJQpUHpqDlANSvhZfrMZXIle3uMQDmQzp78v1Yh7bE78fG8I_ZojfbMuy_NleaZ6Sf1x8ElxgkCCNgETWIPx12e')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<span class="absolute bottom-2 left-3 font-code-snippet text-xs text-secondary bg-surface-container-lowest/80 px-2 py-0.5 rounded">Action: Disconnect USB Drive</span>
+</div>
+</div>
+</article>
+<!-- PASO 11 -->
+<article class="bg-surface-container-low p-space-md rounded-xl shadow-lg relative flex flex-col gap-space-md hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center font-headline-sm text-headline-sm font-semibold">11</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-primary">Fase OOBE</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Experiencia Fuera de la Caja (OOBE)</h3>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">manage_accounts</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Configure el nombre del equipo, la cuenta de usuario local o corporativa, contraseñas de acceso y deshabilite las opciones de telemetría invasiva y diagnósticos según normativas educativas.
+        </p>
+<div class="relative w-full h-52 rounded-lg bg-surface-container-lowest overflow-hidden shadow-inner flex flex-col">
+<div class="h-7 w-full bg-surface-container-high/90 px-space-xs flex items-center justify-between text-outline">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary/60"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-bright"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary/60"></span>
+</div>
+<span class="font-code-snippet text-[11px] text-on-surface-variant tracking-wider">OOBE_PRIVACY_ACCOUNTS.PNG</span>
+<span class="material-symbols-outlined text-[14px]">photo_camera</span>
+</div>
+<div class="relative flex-1 w-full bg-cover bg-center" data-alt="Modern Out of Box Experience user account configuration page showing account setup forms, toggle switches for telemetry and privacy in a dark mode UI with cyan switches." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD9LaakKqN31N6vr7pLdUJBeppuAMH4kMyudwcN_F9qhLqZdBB7DuR8VZK0npEe8Y-SjdGX0lEB8GBtnzJqSMbaNxa6f-NY7jhwazZGtRO_RrVLRp_XOk2JxU-PHxF2oBspn4HV-LW7Z8qaWqIYrCPD7AtUx2GQLdJzNAr0Jpd0BXJqeBXywLJrz8-17C6qhpryJUpTNc3pb6qrV7MxrqOCiwCpWgr8NobqU2QYo9ia')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<span class="absolute bottom-2 left-3 font-code-snippet text-xs text-primary bg-surface-container-lowest/80 px-2 py-0.5 rounded">User: Local Admin Created</span>
+</div>
+</div>
+</article>
+<!-- PASO 12 -->
+<article class="bg-surface-container-low p-space-md rounded-xl shadow-lg relative flex flex-col gap-space-md hover:bg-surface-container transition-all">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center font-headline-sm text-headline-sm font-semibold">12</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-secondary">Controladores</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Instalación de Drivers &amp; Updates</h3>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">system_update</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Conecte a Internet, ejecute Windows Update para compilar controladores oficiales (Chipset, GPU integrada, audio y adaptadores LAN/WLAN). Instale los parches de seguridad críticos correspondientes.
+        </p>
+<div class="relative w-full h-52 rounded-lg bg-surface-container-lowest overflow-hidden shadow-inner flex flex-col">
+<div class="h-7 w-full bg-surface-container-high/90 px-space-xs flex items-center justify-between text-outline">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary/60"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-bright"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary/60"></span>
+</div>
+<span class="font-code-snippet text-[11px] text-on-surface-variant tracking-wider">DRIVER_UPDATE_FETCH.PNG</span>
+<span class="material-symbols-outlined text-[14px]">photo_camera</span>
+</div>
+<div class="relative flex-1 w-full bg-cover bg-center" data-alt="Screenshot of an operating system update utility downloading hardware vendor drivers, display drivers, audio codec updates with progress bars in cyan and pink accents." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCuVdMqmX8Qtn_4OFN62T2jIf4BYLyZotpuSXPyAdrYE4jQIIlVO1U85VsaoB0Wlk1zP4UnM26JEabXIdcySfAmyZVcJXFIwX02lpxegXPgNr76pz8Q9cwnKm-kb6Uzqf7ltHp5TFDclbUxePhREteguvMa-yc7tYrLWq_go0MGOiMC5N-jRUXm-SQoAacfDP8MtIVCle0bn0X-aT1VkfYr7_6CNhUm2LR56LGddPXp')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<span class="absolute bottom-2 left-3 font-code-snippet text-xs text-secondary bg-surface-container-lowest/80 px-2 py-0.5 rounded">Drivers: 6 packages synced</span>
+</div>
+</div>
+</article>
+<!-- PASO 13 (Full width spanned at bottom of timeline) -->
+<article class="bg-surface-container-low p-space-md rounded-xl shadow-lg relative flex flex-col gap-space-md hover:bg-surface-container transition-all xl:col-span-2">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-gradient-to-r from-primary-container to-secondary-container text-on-primary flex items-center justify-center font-headline-sm text-headline-sm font-semibold">13</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-primary">Auditoría Final</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Verificación en Administrador de Dispositivos</h3>
+</div>
+</div>
+<span class="material-symbols-outlined text-tertiary">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Ejecute `devmgmt.msc` para certificar que ningún componente presente signos de interrogación o advertencia de conflicto. Verifique conectividad de red, resolución nativa del panel y audio del sistema antes de la entrega final.
+        </p>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-md mt-space-xs">
+<!-- Screenshot Left -->
+<div class="relative w-full h-56 rounded-lg bg-surface-container-lowest overflow-hidden shadow-inner flex flex-col">
+<div class="h-7 w-full bg-surface-container-high/90 px-space-xs flex items-center justify-between text-outline">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary/60"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-bright"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary/60"></span>
+</div>
+<span class="font-code-snippet text-[11px] text-on-surface-variant tracking-wider">DEVMGMT_CLEAN_TREE.PNG</span>
+<span class="material-symbols-outlined text-[14px]">verified</span>
+</div>
+<div class="relative flex-1 w-full bg-cover bg-center" data-alt="Clean screenshot of the Windows Device Manager showing all hardware branches expanded without any yellow caution symbols, zero driver conflicts, crisp high contrast technical typography." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDIuCg6PyYw67qIgTdWFGoTkc-wuP3EEz4WD6wygmyuXwERkEMMmX3S-gchI-XK_Qj_DWe0sMRRjch-B4dsCaKJI1cX87giqMU4YZcC8ScqCvv1OwaE7ot_R4bvxy9WHH9eQbNpFq9nuiBipnzlHs2Bipfw1jEh7MFbAppeftbR_A34a-1aMF_-XgcwGA530gIGOOnx6GwsP7hErgZKXGy70SW4uQpFC3vi6NX31BuA')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<span class="absolute bottom-2 left-3 font-code-snippet text-xs text-primary bg-surface-container-lowest/80 px-2 py-0.5 rounded">Status: 0 Dispositivos Desconocidos</span>
+</div>
+</div>
+<!-- Technical Checklist Right -->
+<div class="bg-surface-container-highest/60 p-space-md rounded-lg flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Lista de Chequeo de Laboratorio</span>
+<div class="flex flex-col gap-1.5 pt-space-xs">
+<label class="flex items-center gap-space-xs text-body-sm text-on-surface-variant cursor-pointer">
+<input checked="" class="accent-primary-container w-4 h-4 rounded" type="checkbox"/>
+<span>Partición EFI &amp; GPT verificada (`diskpart / list disk`)</span>
+</label>
+<label class="flex items-center gap-space-xs text-body-sm text-on-surface-variant cursor-pointer">
+<input checked="" class="accent-primary-container w-4 h-4 rounded" type="checkbox"/>
+<span>Adaptador gráfico con aceleración Direct3D habilitada</span>
+</label>
+<label class="flex items-center gap-space-xs text-body-sm text-on-surface-variant cursor-pointer">
+<input checked="" class="accent-primary-container w-4 h-4 rounded" type="checkbox"/>
+<span>Pila TCP/IP operativa y conectividad DNS probada</span>
+</label>
+<label class="flex items-center gap-space-xs text-body-sm text-on-surface-variant cursor-pointer">
+<input checked="" class="accent-secondary-container w-4 h-4 rounded" type="checkbox"/>
+<span>Punto de restauración inicial creado con éxito</span>
+</label>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<span class="font-code-snippet text-xs text-outline">DIAGNOSTIC: SUCCESS (Code 0x0)</span>
+<span class="px-2 py-0.5 rounded bg-primary-container/20 text-primary font-label-sm text-label-sm">Fase 13/13 Completada</span>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Interactive Terminal Sandbox / Command Helper -->
+<section class="w-full px-gutter pb-space-xl">
+<div class="bg-surface-container-lowest rounded-xl shadow-2xl p-space-md relative overflow-hidden">
+<div class="flex items-center justify-between pb-space-sm mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="flex gap-1.5">
+<span class="w-3 h-3 rounded-full bg-secondary-container"></span>
+<span class="w-3 h-3 rounded-full bg-surface-bright"></span>
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+</div>
+<span class="font-code-snippet text-code-snippet text-on-surface font-semibold">diskpart_partitioning_helper.cmd</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Modo Comando de Respaldo</span>
+</div>
+<div class="bg-[#18141c] p-space-md rounded-lg font-code-snippet text-code-snippet text-on-surface leading-relaxed overflow-x-auto shadow-inner">
+<div class="text-outline">// Si el instalador gráfico falla en la selección de particiones (Paso 8), presione Shift + F10 para abrir consola y ejecutar:</div>
+<div class="pt-2"><span class="text-tertiary">X:\Sources&gt;</span> <span class="text-primary font-semibold">diskpart</span></div>
+<div><span class="text-tertiary">DISKPART&gt;</span> <span class="text-on-surface">list disk</span> <span class="text-outline">// Identifica el número de disco destino</span></div>
+<div><span class="text-tertiary">DISKPART&gt;</span> <span class="text-on-surface">select disk 0</span></div>
+<div><span class="text-tertiary">DISKPART&gt;</span> <span class="text-secondary font-semibold">clean</span> <span class="text-outline">// Elimina registros previos de MBR/GPT</span></div>
+<div><span class="text-tertiary">DISKPART&gt;</span> <span class="text-primary font-semibold">convert gpt</span> <span class="text-outline">// Estructura la tabla de particiones GUID para UEFI</span></div>
+<div><span class="text-tertiary">DISKPART&gt;</span> <span class="text-on-surface">exit</span></div>
+<div class="text-primary-container pt-2">Operación completada exitosamente. Actualice la lista de discos en la interfaz gráfica.</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="w-full px-gutter py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg mb-space-lg"><div class="flex flex-col gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary font-semibold">OS.INSTALL</span><p class="font-body-sm text-body-sm text-on-surface-variant">Proyecto Integrador – Sistemas Operativos</p><p class="font-body-sm text-body-sm text-outline">Plataforma didáctica técnica de arquitectura y despliegue de SO para formación técnico-profesional.</p></div><div class="flex flex-col gap-space-xs"><span class="font-label-md text-label-md uppercase tracking-wider text-on-surface font-semibold">Contexto Académico</span><p class="font-body-sm text-body-sm text-on-surface-variant">3.º Medio – Especialidad Programación</p><p class="font-body-sm text-body-sm text-on-surface-variant">Docente / Asignatura: Sistemas Operativos Locales</p></div><div class="flex flex-col gap-space-xs"><span class="font-label-md text-label-md uppercase tracking-wider text-on-surface font-semibold">Autores del Proyecto</span><p class="font-body-sm text-body-sm text-on-surface-variant">Darcy Lopez</p><p class="font-body-sm text-body-sm text-on-surface-variant">Antonia Navarro</p><p class="font-body-sm text-body-sm text-outline">Desarrolladores &amp; Documentación Técnica</p></div><div class="flex flex-col gap-space-xs"><span class="font-label-md text-label-md uppercase tracking-wider text-on-surface font-semibold">Recursos &amp; Ética</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="bibliografia" href="#">Documentación Técnica Oficial</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary transition-colors" data-path="declaracion-ia" href="#">Declaración de Uso de IA</a><span class="font-body-sm text-body-sm text-outline">Licencia Educativa Dual</span></div></div><div class="pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm"><p class="font-body-sm text-body-sm text-outline">© 2024 Especialidad de Programación. Todos los derechos reservados.</p><div class="flex items-center gap-space-xs"><span class="inline-block w-2 h-2 rounded-full bg-primary-container shadow-[0_0_8px_#38bdf8]"></span><span class="font-label-sm text-label-sm text-on-surface-variant">Kernel v3.8 LTS // Entorno Local Estable</span></div></div></div></footer></body></html>
